@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Allow: /privacy
 
 Sitemap: https://indokudev.my.id/sitemap-index.xml
